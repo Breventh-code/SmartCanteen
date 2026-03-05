@@ -1,0 +1,63 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#4490E6"
+    android:backgroundTintMode="src_atop"
+    android:gravity="center|top"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="Menu Kantin"
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textSize="30dp"
+        android:textStyle="bold" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="624dp"
+        android:background="@drawable/rounded_card"
+        app:cardBackgroundColor="#DC4490E6">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="624dp"
+            android:background="@drawable/rounded_card"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="15dp">
+
+            <Button
+                android:id="@+id/btnAyam"
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                android:background="@drawable/round_button"
+                android:text="Pesan Ayam Geprek - Rp18000" />
+
+            <Button
+                android:id="@+id/btnMie"
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                android:layout_margin="10dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/round_button"
+                android:text="Pesan Mie Ayam - Rp12000" />
+
+            <Button
+                android:id="@+id/btnNasi"
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/round_button"
+                android:text="Pesan Nasi Goreng - Rp15000" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>
