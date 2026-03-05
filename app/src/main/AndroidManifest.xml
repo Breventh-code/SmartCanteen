@@ -10,6 +10,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
+<<<<<<< HEAD
         android:theme="@style/Theme.SmartCanteen">
 
         <!-- Activity Login -->
@@ -35,6 +36,21 @@
             android:name=".DetailActivity"
             android:exported="false"/>
 
+=======
+        android:theme="@style/Theme.BelajarIntent">
+        <activity
+            android:name="SecondActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+>>>>>>> 1084d3d81655a04117f547c556fe26f0e6c511c7
     </application>
 
 </manifest>

@@ -22,6 +22,10 @@ dependencyResolutionManagement {
     }
 }
 
+<<<<<<< HEAD
 rootProject.name = "SmartCanteen"
+=======
+rootProject.name = "BelajarIntent"
+>>>>>>> 1084d3d81655a04117f547c556fe26f0e6c511c7
 include(":app")
  

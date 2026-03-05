@@ -1,10 +1,17 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+<<<<<<< HEAD
 }
 
 android {
     namespace = "com.example.smartcanteen"
+=======
+    id("kotlin-parcelize")
+}
+android {
+    namespace = "com.example.belajarintent"
+>>>>>>> 1084d3d81655a04117f547c556fe26f0e6c511c7
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -12,8 +19,13 @@ android {
     }
 
     defaultConfig {
+<<<<<<< HEAD
         applicationId = "com.example.smartcanteen"
         minSdk = 33
+=======
+        applicationId = "com.example.belajarintent"
+        minSdk = 36
+>>>>>>> 1084d3d81655a04117f547c556fe26f0e6c511c7
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
@@ -49,7 +61,13 @@ dependencies {
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
     implementation(libs.androidx.appcompat)
+<<<<<<< HEAD
     implementation(libs.androidx.cardview)
+=======
+    implementation(libs.material)
+    implementation(libs.androidx.activity)
+    implementation(libs.androidx.constraintlayout)
+>>>>>>> 1084d3d81655a04117f547c556fe26f0e6c511c7
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
